@@ -57,7 +57,6 @@ flowchart TB
 
 ## Free Models (Current)
 
-- `beam-free`
 - `big-pickle`
 - `deepseek-v4.1-flash-free`
 - `flint-40b-free`

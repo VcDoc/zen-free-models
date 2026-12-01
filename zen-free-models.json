@@ -1,8 +1,7 @@
 {
-  "updatedAt": "2026-11-30T16:35:42.731Z",
+  "updatedAt": "2026-12-01T23:28:10.602Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
-    "beam-free",
     "big-pickle",
     "deepseek-v4.1-flash-free",
     "flint-40b-free",
@@ -15,8 +14,8 @@
     "seaglass-alpha-free"
   ],
   "raw": {
-    "totalModelsFound": 110,
-    "scrapeTimestamp": 1796056542731,
+    "totalModelsFound": 108,
+    "scrapeTimestamp": 1796167690602,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -247,10 +246,6 @@
         "isFree": false
       },
       {
-        "modelId": "kimi-k2.7-code",
-        "isFree": false
-      },
-      {
         "modelId": "kimi-k3",
         "isFree": false
       },
@@ -304,10 +299,6 @@
       },
       {
         "modelId": "iceman-free",
-        "isFree": true
-      },
-      {
-        "modelId": "beam-free",
         "isFree": true
       },
       {
