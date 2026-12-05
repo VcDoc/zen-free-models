@@ -67,6 +67,8 @@ flowchart TB
 - `nemotron-3.5-lightning-free`
 - `nemotron-3.5-super-vl-free`
 - `seaglass-alpha-free`
+- `subq-savant-1.4-free`
+- `tinsel-alpha-free`
 
 ## Requirements
 

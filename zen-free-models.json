@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:44:17.944Z",
+  "updatedAt": "2026-12-05T14:00:45.075Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
@@ -11,11 +11,13 @@
     "mimo-v2.6-flash-free",
     "nemotron-3.5-lightning-free",
     "nemotron-3.5-super-vl-free",
-    "seaglass-alpha-free"
+    "seaglass-alpha-free",
+    "subq-savant-1.4-free",
+    "tinsel-alpha-free"
   ],
   "raw": {
-    "totalModelsFound": 108,
-    "scrapeTimestamp": 1796363057944,
+    "totalModelsFound": 110,
+    "scrapeTimestamp": 1796479245075,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -447,6 +449,14 @@
       },
       {
         "modelId": "seaglass-alpha-free",
+        "isFree": true
+      },
+      {
+        "modelId": "subq-savant-1.4-free",
+        "isFree": true
+      },
+      {
+        "modelId": "tinsel-alpha-free",
         "isFree": true
       }
     ]
