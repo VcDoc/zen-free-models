@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:00:45.075Z",
+  "updatedAt": "2026-12-06T14:11:24.305Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
@@ -17,7 +17,7 @@
   ],
   "raw": {
     "totalModelsFound": 110,
-    "scrapeTimestamp": 1796479245075,
+    "scrapeTimestamp": 1796566284305,
     "allModels": [
       {
         "modelId": "big-pickle",
