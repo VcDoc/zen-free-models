@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:11:24.305Z",
+  "updatedAt": "2026-12-07T16:40:46.473Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
@@ -16,8 +16,8 @@
     "tinsel-alpha-free"
   ],
   "raw": {
-    "totalModelsFound": 110,
-    "scrapeTimestamp": 1796566284305,
+    "totalModelsFound": 111,
+    "scrapeTimestamp": 1796661646473,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -458,6 +458,10 @@
       {
         "modelId": "tinsel-alpha-free",
         "isFree": true
+      },
+      {
+        "modelId": "deepseek-v4.1-flash-ultra-fast",
+        "isFree": false
       }
     ]
   }
