@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:40:46.473Z",
+  "updatedAt": "2026-12-08T16:14:05.104Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
@@ -17,7 +17,7 @@
   ],
   "raw": {
     "totalModelsFound": 111,
-    "scrapeTimestamp": 1796661646473,
+    "scrapeTimestamp": 1796746445104,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -73,10 +73,6 @@
       },
       {
         "modelId": "claude-opus-5-5",
-        "isFree": false
-      },
-      {
-        "modelId": "claude-sonnet-4-5",
         "isFree": false
       },
       {
@@ -461,6 +457,10 @@
       },
       {
         "modelId": "deepseek-v4.1-flash-ultra-fast",
+        "isFree": false
+      },
+      {
+        "modelId": "amazon-ergo-1.0",
         "isFree": false
       }
     ]
