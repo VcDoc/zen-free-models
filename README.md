@@ -64,11 +64,11 @@ flowchart TB
 - `iceman-free`
 - `jev-1.13-free`
 - `mimo-v2.6-flash-free`
+- `muse-ember-1.1-free`
 - `nemotron-3.5-lightning-free`
 - `nemotron-3.5-super-vl-free`
 - `seaglass-alpha-free`
 - `subq-savant-1.4-free`
-- `tinsel-alpha-free`
 
 ## Requirements
 

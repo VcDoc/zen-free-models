@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:14:05.104Z",
+  "updatedAt": "2026-12-09T18:42:08.002Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
@@ -9,15 +9,15 @@
     "iceman-free",
     "jev-1.13-free",
     "mimo-v2.6-flash-free",
+    "muse-ember-1.1-free",
     "nemotron-3.5-lightning-free",
     "nemotron-3.5-super-vl-free",
     "seaglass-alpha-free",
-    "subq-savant-1.4-free",
-    "tinsel-alpha-free"
+    "subq-savant-1.4-free"
   ],
   "raw": {
-    "totalModelsFound": 111,
-    "scrapeTimestamp": 1796746445104,
+    "totalModelsFound": 116,
+    "scrapeTimestamp": 1796841728002,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -364,6 +364,10 @@
         "isFree": false
       },
       {
+        "modelId": "seedance-2.5",
+        "isFree": false
+      },
+      {
         "modelId": "text-embedding-3-small",
         "isFree": false
       },
@@ -452,15 +456,31 @@
         "isFree": true
       },
       {
-        "modelId": "tinsel-alpha-free",
-        "isFree": true
-      },
-      {
         "modelId": "deepseek-v4.1-flash-ultra-fast",
         "isFree": false
       },
       {
         "modelId": "amazon-ergo-1.0",
+        "isFree": false
+      },
+      {
+        "modelId": "qwen3.8-omni-flash",
+        "isFree": false
+      },
+      {
+        "modelId": "muse-ember-1.1-free",
+        "isFree": true
+      },
+      {
+        "modelId": "seedance-2.5-flash",
+        "isFree": false
+      },
+      {
+        "modelId": "veo-3.1",
+        "isFree": false
+      },
+      {
+        "modelId": "veo-3.1-fast",
         "isFree": false
       }
     ]
