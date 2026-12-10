@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T18:42:08.002Z",
+  "updatedAt": "2026-12-10T20:35:41.225Z",
   "source": "https://opencode.ai/docs/zen/",
   "modelIds": [
     "big-pickle",
     "deepseek-v4.1-flash-free",
-    "flint-40b-free",
+    "flint-v1.1-free",
     "hy4-flash-free",
     "iceman-free",
     "jev-1.13-free",
@@ -16,8 +16,8 @@
     "subq-savant-1.4-free"
   ],
   "raw": {
-    "totalModelsFound": 116,
-    "scrapeTimestamp": 1796841728002,
+    "totalModelsFound": 117,
+    "scrapeTimestamp": 1796934941225,
     "allModels": [
       {
         "modelId": "big-pickle",
@@ -300,10 +300,6 @@
         "isFree": true
       },
       {
-        "modelId": "flint-40b-free",
-        "isFree": true
-      },
-      {
         "modelId": "nemotron-3.5-super-vl-free",
         "isFree": true
       },
@@ -472,6 +468,10 @@
         "isFree": true
       },
       {
+        "modelId": "flint-v1.1-free",
+        "isFree": true
+      },
+      {
         "modelId": "seedance-2.5-flash",
         "isFree": false
       },
@@ -481,6 +481,10 @@
       },
       {
         "modelId": "veo-3.1-fast",
+        "isFree": false
+      },
+      {
+        "modelId": "gemini-nano-banana-3",
         "isFree": false
       }
     ]

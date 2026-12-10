@@ -59,7 +59,7 @@ flowchart TB
 
 - `big-pickle`
 - `deepseek-v4.1-flash-free`
-- `flint-40b-free`
+- `flint-v1.1-free`
 - `hy4-flash-free`
 - `iceman-free`
 - `jev-1.13-free`
